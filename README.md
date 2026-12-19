@@ -1,4 +1,4 @@
-#  Amazon E-Commerce Marketplace — SQL Data Analysis
+#  Amazon E-Commerce Marketplace — SQL Data Analysis 
 
 ##  Project Overview
 This repository contains an end-to-end **SQL exploratory and business performance analysis** of an Amazon UK e-commerce marketplace dataset [0.1.7]. The goal of this project is to evaluate overall revenue and profitability, uncover seasonal and promotional trends, examine customer purchasing and payment behaviors, and identify operational friction across shipping modes and order statuses [0.1.7].
