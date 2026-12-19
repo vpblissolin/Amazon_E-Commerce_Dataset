@@ -1,3 +1,6 @@
+Note: These tables in the insights.md file is created by copying and pasting the output tables from sql queries in csv format in VS code and converted into markdown file recognizable tables using an extension (Markdown Table by Takumi Ishii) from VS code.
+
+
 ##  Key Business Insights
 
 ### 1. Overall Business Performance
